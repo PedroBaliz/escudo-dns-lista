@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "list_version": 2,
+  "created": 1797053971,
+  "created_utc": "2026-12-12T05:39:31Z",
+  "count": 201811,
+  "threats": 125738,
+  "ads": 76073,
+  "size": 1009087,
+  "crc32": "0ad53c0c",
+  "sha256": "bbc3522ec9d2ff3243c304f706f495ce7efe6b58be3bf47166f54cbcbff9bc6c",
+  "complements_adguard": true,
+  "sources": {
+    "Lista extra": 0,
+    "HaGeZi TIF Mini": 125738,
+    "HaGeZi Normal": 174426
+  },
+  "public_key": "fd27ba7fa5019af7cd8b2b6c927410f9068acf389600eda71c044212301d7f9c",
+  "signature": "f1c578b6cf8ad23f5603bd68ea800b853ddece0bc9e7a09e64c38c839a4bf56dbaa0cf917514305ce2c51e110b110c4eaed8326d1e6d19e4a5b34a76628a9c0d"
+}
