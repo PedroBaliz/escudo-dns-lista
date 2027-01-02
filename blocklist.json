@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "list_version": 2,
+  "created": 1798900284,
+  "created_utc": "2027-01-02T14:31:24Z",
+  "count": 227951,
+  "threats": 129748,
+  "ads": 98203,
+  "size": 1139787,
+  "crc32": "f4a8a471",
+  "sha256": "7471ba3ec670e63e95b4274b34967826334a3d41cf47fc108ae712c3c27f26a3",
+  "complements_adguard": true,
+  "sources": {
+    "Lista extra": 0,
+    "HaGeZi TIF Mini": 129748,
+    "Apostas": 27,
+    "HaGeZi Normal": 197207,
+    "HaGeZi Pop-Up Ads": 74965
+  },
+  "public_key": "fd27ba7fa5019af7cd8b2b6c927410f9068acf389600eda71c044212301d7f9c",
+  "signature": "979a3cb6ab9a763b89428feeb8a1e7e814e2edeb67a043f487abc6e30d3ec1f66637f3549c47945fb72d3bb59d3df9afb6688ef7a0743d1fbb011dcb9a634903"
+}
